@@ -4,7 +4,7 @@ Tests whether trucking/freight shipment activity is a leading indicator for the 
 
 ## Finding
 
-Freight shipments and industrial production are clearly correlated (peak correlation ~0.37), but freight does not Granger-cause industrial production at any tested lag (1-6 months, all p-values above 0.05). In plain terms: freight activity moves closely together with the broader economy, but it does not appear to move ahead of it in a statistically meaningful way over this sample. This pushes back somewhat on the common claim that freight/trucking is a reliable early-warning economic indicator - at least in this window, it looks more like a coincident indicator than a leading one.
+Freight shipments and industrial production are clearly correlated (peak correlation ~0.37), but freight does not Granger-cause industrial production at any tested lag (1-6 months, all p-values above 0.05). Plainly, freight activity moves closely together with the broader economy, but it does not appear to move ahead of it in a statistically meaningful way over this sample. This pushes back somewhat on the common claim that freight/trucking is a reliable early-warning economic indicator. In this window, it looks more like a coincident indicator than a leading one.
 
 | Lag (months) | Correlation |
 |---|---|

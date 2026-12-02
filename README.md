@@ -60,4 +60,4 @@ python src/visualize.py
 
 ## Caveats
 
-The Cass Freight Index is only available on FRED from 2016 onward, which limits the sample to about 10.5 years and only one recession (the brief COVID downturn in 2020). A null result on Granger causality here does not necessarily mean freight is never a leading indicator - it may reflect the short window and the unusual nature of the one recession in the sample, rather than disproving the leading-indicator idea more broadly. A longer historical dataset (e.g. from an alternate source going back to 1990) would be a natural next step to test this more thoroughly.
+The Cass Freight Index is only available on FRED from 2016 onward, which limits the sample to about 10.5 years and only one recession (the brief COVID downturn in 2020). A null result on Granger causality here does not necessarily mean freight is never a leading indicator; it may reflect the short window and the unusual nature of the one recession in the sample, rather than disproving the leading-indicator idea more broadly.
